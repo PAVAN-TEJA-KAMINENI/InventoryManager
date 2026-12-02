@@ -1,0 +1,15 @@
+# Compiled files
+*.class
+out/
+bin/
+
+# IDE settings (different on each computer)
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Local app data
+inventory.csv
