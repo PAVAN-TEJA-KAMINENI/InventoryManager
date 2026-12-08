@@ -1,67 +1,198 @@
-# Inventory / Stock Manager
+# \# Inventory Management System
 
-A Java + JavaFX desktop application that stores data in a CSV file (no database).
+# 
 
-## Requirements
+# A desktop-based Inventory Management System developed using \*\*Java and JavaFX\*\*. The application helps users manage inventory items, maintain stock details, and generate inventory reports. It uses CSV file handling for data storage without requiring a database.
 
-- JDK 17 or higher (21 recommended)
-- JavaFX SDK 17 or 21
-- Git
+# 
 
-## Compile and run (Windows Command Prompt)
+# \## Features
 
-Run these inside the project folder, after the `.java` files have been added.
-Change the JavaFX path if yours is different.
+# 
 
-```
-javac --module-path "C:\javafx-sdk-21\lib" --add-modules javafx.controls *.java
-java --module-path "C:\javafx-sdk-21\lib" --add-modules javafx.controls InventoryApp
-```
+# \- Add new inventory items.
 
-## Team workflow
+# \- View and manage existing inventory.
 
-Do not commit directly to `main`. Use one branch for each task.
+# \- Update item details and stock quantities.
 
-1. Get the latest code:
-   ```
-   git switch main
-   git pull
-   ```
-2. Create your branch:
-   ```
-   git switch -c feature/your-task
-   ```
-3. Write your code, then compile and run it.
-4. Save and upload your work:
-   ```
-   git status
-   git add .
-   git commit -m "Describe what you changed"
-   git push -u origin feature/your-task
-   ```
-5. On GitHub, open a Pull Request into `main`.
-6. A teammate reviews it and merges it.
-7. Everyone runs step 1 again before starting the next task.
+# \- Delete inventory items.
 
-## If there is a merge conflict
+# \- Store and retrieve inventory data using CSV files.
 
-On your branch, with your work committed:
+# \- Generate inventory reports.
 
-```
-git pull origin main
-```
+# \- User-friendly graphical interface using JavaFX.
 
-Open the files Git lists. Keep the correct code and delete the
-`<<<<<<<`, `=======` and `>>>>>>>` lines. Compile and run, then:
+# 
 
-```
-git add .
-git commit -m "Resolve merge conflict"
-git push
-```
+# \## Technologies Used
 
-## Team rules
+# 
 
-- `main` must always compile and run.
-- Make small commits with clear messages.
-- Tell the team before editing a file someone else is working on.
+# | Technology | Purpose |
+
+# |---|---|
+
+# | Java | Core application logic |
+
+# | JavaFX | Graphical User Interface |
+
+# | CSV | Data storage |
+
+# | File Handling | Reading and writing inventory data |
+
+# | Git \& GitHub | Version control and project hosting |
+
+# 
+
+# \## Project Structure
+
+# 
+
+# ```text
+
+# InventoryManager/
+
+# │
+
+# ├── src/
+
+# │   ├── InventoryApp.java
+
+# │   ├── InventoryService.java
+
+# │   ├── Item.java
+
+# │   ├── FileHandler.java
+
+# │   └── ReportService.java
+
+# │
+
+# ├── Documentation/
+
+# │   └── Inventory\_Manager\_Project\_Report.docx
+
+# │
+
+# ├── Presentation/
+
+# │   └── InventoryManager\_Presentation.pptx
+
+# │
+
+# ├── README.md
+
+# └── .gitignore
+
+# ```
+
+# 
+
+# \## Requirements
+
+# 
+
+# \- JDK 17 or higher
+
+# \- JavaFX SDK (27.0.1.1 used during development)
+
+# \- Windows operating system (development environment)
+
+# 
+
+# \## How to Run the Project
+
+# 
+
+# \### 1. Clone the repository
+
+# 
+
+# ```bash
+
+# git clone https://github.com/PAVAN-TEJA-KAMINENI/InventoryManager.git
+
+# cd InventoryManager
+
+# ```
+
+# 
+
+# \### 2. Compile the Java source files
+
+# 
+
+# Replace the JavaFX SDK path below with the location of your JavaFX SDK installation.
+
+# 
+
+# ```bash
+
+# javac -d out --module-path "C:\\Program Files\\Java\\javafx-sdk-27.0.1.1\\lib" --add-modules javafx.controls src\\\*.java
+
+# ```
+
+# 
+
+# \### 3. Run the application
+
+# 
+
+# ```bash
+
+# java --module-path "C:\\Program Files\\Java\\javafx-sdk-27.0.1.1\\lib" --add-modules javafx.controls -cp out InventoryApp
+
+# ```
+
+# 
+
+# \## Data Storage
+
+# 
+
+# The application uses CSV file handling to store and retrieve inventory information. No external database is required.
+
+# 
+
+# The application may create or update its CSV data file while running. Ensure the application has permission to write to its working directory.
+
+# 
+
+# \## Project Documentation
+
+# 
+
+# \- \*\*Project Report:\*\* Available in the `Documentation` folder.
+
+# \- \*\*Project Presentation:\*\* Available in the `Presentation` folder.
+
+# 
+
+# \## Project Information
+
+# 
+
+# \*\*Project Name:\*\* Inventory Management System
+
+# 
+
+# \*\*Programming Language:\*\* Java
+
+# 
+
+# \*\*GUI Framework:\*\* JavaFX
+
+# 
+
+# \*\*Project Type:\*\* Java Programming Project-Based Learning (PBL)
+
+# 
+
+# \---
+
+# 
+
+# Developed as part of the Java Programming Project-Based Learning course.
+

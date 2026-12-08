@@ -1,15 +1,26 @@
-# Compiled files
+# Compiled Java files
 *.class
 out/
 bin/
 
-# IDE settings (different on each computer)
+# IDE settings
+.vscode/
 .idea/
 *.iml
-.vscode/
 .classpath
 .project
 .settings/
 
-# Local app data
+# Local application data
 inventory.csv
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment files
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
